@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Libro Destacado</title>
+</head>
+<body>
+    <h1>🏆 Libro con Más Páginas</h1>
+    <div th:if="${libroDestacado != null}">
+        <p><strong>Título:</strong> <span th:text="${libroDestacado.titulo}">Título</span></p>
+        <p><strong>Autor:</strong> <span th:text="${libroDestacado.autor}">Autor</span></p>
+        <p><strong>Páginas:</strong> <span th:text="${libroDestacado.paginas}">0</span></p>
+        <p><strong>Año:</strong> <span th:text="${libroDestacado.anioPublicacion}">0</span></p>
+    </div>
+    <div th:if="${libroDestacado == null}">
+        <p>No hay libros registrados.</p>
+    </div>
+    <hr>
+    <a href="/">🏠 Inicio</a>
+</body>
+</html>

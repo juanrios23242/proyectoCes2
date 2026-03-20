@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Consultas</title>
+</head>
+<body>
+    <h1>🔍 Consultas con Streams</h1>
+    <ul>
+        <li>
+            <strong>¿Hay bibliotecas sin libros?</strong> 
+            <span th:if="${haySinLibros}" style="color:green">✅ Sí</span>
+            <span th:unless="${haySinLibros}" style="color:red">❌ No</span>
+        </li>
+        <li>
+            <strong>¿Hay bibliotecas con más de un libro?</strong> 
+            <span th:if="${hayConMasDeUno}" style="color:green">✅ Sí</span>
+            <span th:unless="${hayConMasDeUno}" style="color:red">❌ No</span>
+        </li>
+        <li>
+            <strong>¿Ninguna biblioteca tiene más de 3 libros?</strong> 
+            <span th:if="${ningunaConMasDeTres}" style="color:green">✅ Sí</span>
+            <span th:unless="${ningunaConMasDeTres}" style="color:red">❌ No</span>
+        </li>
+    </ul>
+    <hr>
+    <a href="/">🏠 Inicio</a>
+</body>
+</html>

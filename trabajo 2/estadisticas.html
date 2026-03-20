@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Estadísticas</title>
+</head>
+<body>
+    <h1>📊 Estadísticas de Páginas</h1>
+    <ul>
+        <li><strong>Conteo:</strong> <span th:text="${conteo}">0</span></li>
+        <li><strong>Suma total:</strong> <span th:text="${suma}">0</span></li>
+        <li><strong>Promedio:</strong> <span th:text="${promedio}">0.00</span></li>
+        <li><strong>Mínimo:</strong> <span th:text="${min}">0</span></li>
+        <li><strong>Máximo:</strong> <span th:text="${max}">0</span></li>
+    </ul>
+    <hr>
+    <a href="/">🏠 Inicio</a>
+</body>
+</html>

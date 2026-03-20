@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Libros</title>
+</head>
+<body>
+    <h1>📚 Todos los Libros</h1>
+    <h3>Lista completa:</h3>
+    <ul>
+        <li th:each="libro : ${libros}" th:text="${libro}">Libro</li>
+    </ul>
+    
+    <h3>Solo títulos:</h3>
+    <ul>
+        <li th:each="titulo : ${titulos}" th:text="${titulo}">Título</li>
+    </ul>
+    
+    <hr>
+    <a href="/">🏠 Inicio</a>
+</body>
+</html>
